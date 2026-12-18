@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Luvie",
+  "version": "0.1.0",
+  "identifier": "com.luvie.app",
+  "build": {
+    "beforeDevCommand": "pnpm run dev",
+    "devUrl": "http://127.0.0.1:1430",
+    "beforeBuildCommand": "pnpm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Luvie",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 960,
+        "minHeight": 640,
+        "center": true,
+        "decorations": false,
+        "resizable": true,
+        "maximizable": true,
+        "minimizable": true,
+        "shadow": true,
+        "dragDropEnabled": false,
+        "backgroundColor": "#0d0710"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "category": "Lifestyle",
+    "shortDescription": "One cute, personal place for your money, health, food, style and moments.",
+    "longDescription": "Luvie is a personal lifestyle companion: spending and budgets, wellness reminders, recipes and meal plans, a digital wardrobe and private moments, all stored on your own computer.",
+    "publisher": "Luvie",
+    "copyright": "© 2026 Cao Đăng Khoa",
+    "license": "MIT",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "digestAlgorithm": "sha256",
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "languages": ["Vietnamese", "English"],
+        "displayLanguageSelector": true,
+        "startMenuFolder": "Luvie",
+        "compression": "lzma"
+      },
+      "wix": {
+        "language": ["en-US"]
+      }
+    }
+  },
+  "plugins": {}
+}
