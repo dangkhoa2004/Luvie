@@ -1,0 +1,1269 @@
+{
+  "format": "luvie",
+  "version": 1,
+  "savedAt": "2026-12-18T05:00:00.000Z",
+  "profile": {
+    "nickname": "Đăng Khoa",
+    "avatar": "1765000000001-1.png",
+    "createdAt": "2026-09-19T02:00:00.000Z"
+  },
+  "money": {
+    "categories": [
+      {
+        "id": "cat-food",
+        "key": "food",
+        "name": "food",
+        "emoji": "🍓",
+        "color": "#ff7aa8",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-shopping",
+        "key": "shopping",
+        "name": "shopping",
+        "emoji": "🛍️",
+        "color": "#c77dff",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-fashion",
+        "key": "fashion",
+        "name": "fashion",
+        "emoji": "👗",
+        "color": "#ff5fb8",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-beauty",
+        "key": "beauty",
+        "name": "beauty",
+        "emoji": "💄",
+        "color": "#ff8fab",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-transport",
+        "key": "transport",
+        "name": "transport",
+        "emoji": "🚌",
+        "color": "#7ab8ff",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-entertainment",
+        "key": "entertainment",
+        "name": "entertainment",
+        "emoji": "🎀",
+        "color": "#ffb347",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-education",
+        "key": "education",
+        "name": "education",
+        "emoji": "📚",
+        "color": "#8fd6bc",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-health",
+        "key": "health",
+        "name": "health",
+        "emoji": "🌿",
+        "color": "#6fd3a5",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-subscriptions",
+        "key": "subscriptions",
+        "name": "subscriptions",
+        "emoji": "💿",
+        "color": "#9d8cff",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-other",
+        "key": "other",
+        "name": "other",
+        "emoji": "✨",
+        "color": "#b9a7c9",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-salary",
+        "key": "salary",
+        "name": "salary",
+        "emoji": "💼",
+        "color": "#6fd3a5",
+        "type": "income",
+        "archived": false
+      },
+      {
+        "id": "cat-allowance",
+        "key": "allowance",
+        "name": "allowance",
+        "emoji": "💌",
+        "color": "#ff9fcf",
+        "type": "income",
+        "archived": false
+      },
+      {
+        "id": "cat-gift",
+        "key": "gift",
+        "name": "gift",
+        "emoji": "🎁",
+        "color": "#ffb3d9",
+        "type": "income",
+        "archived": false
+      },
+      {
+        "id": "cat-otherIncome",
+        "key": "otherIncome",
+        "name": "otherIncome",
+        "emoji": "🌟",
+        "color": "#d4b5ff",
+        "type": "income",
+        "archived": false
+      },
+      {
+        "id": "cat-custom-coffee",
+        "key": null,
+        "name": "Cà phê",
+        "emoji": "☕",
+        "color": "#c9a27e",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-custom-pets",
+        "key": null,
+        "name": "Thú cưng",
+        "emoji": "🐰",
+        "color": "#f0c987",
+        "type": "expense",
+        "archived": false
+      },
+      {
+        "id": "cat-custom-old",
+        "key": null,
+        "name": "Quà cũ",
+        "emoji": "🧸",
+        "color": "#aaaaaa",
+        "type": "expense",
+        "archived": true
+      }
+    ],
+    "transactions": [
+      {
+        "id": "tx-001",
+        "type": "expense",
+        "amount": 59000,
+        "categoryId": "cat-subscriptions",
+        "note": "Spotify",
+        "date": "2026-11-10",
+        "createdAt": "2026-11-10T05:00:00.000Z",
+        "source": {
+          "kind": "recurring",
+          "id": "rule-spotify"
+        }
+      },
+      {
+        "id": "tx-002",
+        "type": "expense",
+        "amount": 59000,
+        "categoryId": "cat-subscriptions",
+        "note": "Spotify",
+        "date": "2026-12-10",
+        "createdAt": "2026-12-10T05:00:00.000Z",
+        "source": {
+          "kind": "recurring",
+          "id": "rule-spotify"
+        }
+      },
+      {
+        "id": "tx-003",
+        "type": "expense",
+        "amount": 350000,
+        "categoryId": "cat-food",
+        "note": "Đi chợ tuần",
+        "date": "2026-12-05",
+        "createdAt": "2026-12-05T05:00:00.000Z",
+        "source": {
+          "kind": "recurring",
+          "id": "rule-grocery"
+        }
+      },
+      {
+        "id": "tx-004",
+        "type": "expense",
+        "amount": 350000,
+        "categoryId": "cat-food",
+        "note": "Đi chợ tuần",
+        "date": "2026-12-12",
+        "createdAt": "2026-12-12T05:00:00.000Z",
+        "source": {
+          "kind": "recurring",
+          "id": "rule-grocery"
+        }
+      },
+      {
+        "id": "tx-005",
+        "type": "income",
+        "amount": 12000000,
+        "categoryId": "cat-salary",
+        "note": "Lương tháng 12 (part-time)",
+        "date": "2026-12-01",
+        "createdAt": "2026-12-01T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-006",
+        "type": "income",
+        "amount": 500000,
+        "categoryId": "cat-allowance",
+        "note": "Tiền tiêu vặt từ mẹ",
+        "date": "2026-12-15",
+        "createdAt": "2026-12-15T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-007",
+        "type": "income",
+        "amount": 200000,
+        "categoryId": "cat-gift",
+        "note": "Mừng sinh nhật Linh",
+        "date": "2026-12-08",
+        "createdAt": "2026-12-08T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-008",
+        "type": "expense",
+        "amount": 45000,
+        "categoryId": "cat-custom-coffee",
+        "note": "Cà phê sáng với Mai",
+        "date": "2026-12-02",
+        "createdAt": "2026-12-02T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-009",
+        "type": "expense",
+        "amount": 185000,
+        "categoryId": "cat-food",
+        "note": "Cơm trưa",
+        "date": "2026-12-03",
+        "createdAt": "2026-12-03T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-010",
+        "type": "expense",
+        "amount": 120000,
+        "categoryId": "cat-transport",
+        "note": "Grab đi học",
+        "date": "2026-12-04",
+        "createdAt": "2026-12-04T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-011",
+        "type": "expense",
+        "amount": 420000,
+        "categoryId": "cat-beauty",
+        "note": "Son & kem dưỡng",
+        "date": "2026-12-06",
+        "createdAt": "2026-12-06T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-012",
+        "type": "expense",
+        "amount": 95000,
+        "categoryId": "cat-entertainment",
+        "note": "Xem phim",
+        "date": "2026-12-07",
+        "createdAt": "2026-12-07T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-013",
+        "type": "expense",
+        "amount": 260000,
+        "categoryId": "cat-shopping",
+        "note": "Đồ decor phòng",
+        "date": "2026-12-09",
+        "createdAt": "2026-12-09T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-014",
+        "type": "expense",
+        "amount": 80000,
+        "categoryId": "cat-custom-pets",
+        "note": "Thức ăn cho Bông",
+        "date": "2026-12-11",
+        "createdAt": "2026-12-11T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-015",
+        "type": "expense",
+        "amount": 350000,
+        "categoryId": "cat-fashion",
+        "note": "Cardigan hồng",
+        "date": "2026-12-12",
+        "createdAt": "2026-12-12T05:00:00.000Z",
+        "source": {
+          "kind": "closet",
+          "id": "closet-item-001"
+        }
+      },
+      {
+        "id": "tx-016",
+        "type": "expense",
+        "amount": 65000,
+        "categoryId": "cat-custom-coffee",
+        "note": "Trà sữa",
+        "date": "2026-12-13",
+        "createdAt": "2026-12-13T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-017",
+        "type": "expense",
+        "amount": 210000,
+        "categoryId": "cat-education",
+        "note": "Sách tiếng Anh",
+        "date": "2026-12-14",
+        "createdAt": "2026-12-14T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-018",
+        "type": "expense",
+        "amount": 150000,
+        "categoryId": "cat-food",
+        "note": "Bánh tráng trộn",
+        "date": "2026-12-15",
+        "createdAt": "2026-12-15T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-019",
+        "type": "expense",
+        "amount": 330000,
+        "categoryId": "cat-health",
+        "note": "Vitamin tổng hợp",
+        "date": "2026-12-16",
+        "createdAt": "2026-12-16T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-020",
+        "type": "expense",
+        "amount": 75000,
+        "categoryId": "cat-transport",
+        "note": "Gửi xe",
+        "date": "2026-12-16",
+        "createdAt": "2026-12-16T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-021",
+        "type": "expense",
+        "amount": 120000,
+        "categoryId": "cat-food",
+        "note": "Pizza nhóm bạn",
+        "date": "2026-12-17",
+        "createdAt": "2026-12-17T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-022",
+        "type": "expense",
+        "amount": 39000,
+        "categoryId": "cat-custom-coffee",
+        "note": "Matcha latte",
+        "date": "2026-12-18",
+        "createdAt": "2026-12-18T05:00:00.000Z",
+        "source": null
+      },
+      {
+        "id": "tx-023",
+        "type": "expense",
+        "amount": 60000,
+        "categoryId": "cat-food",
+        "note": "Ăn sáng",
+        "date": "2026-12-18",
+        "createdAt": "2026-12-18T05:00:00.000Z",
+        "source": null
+      }
+    ],
+    "budgets": [
+      {
+        "id": "budget-overall",
+        "categoryId": null,
+        "amount": 6000000
+      },
+      {
+        "id": "budget-food",
+        "categoryId": "cat-food",
+        "amount": 1500000
+      },
+      {
+        "id": "budget-shopping",
+        "categoryId": "cat-shopping",
+        "amount": 1000000
+      },
+      {
+        "id": "budget-beauty",
+        "categoryId": "cat-beauty",
+        "amount": 500000
+      }
+    ],
+    "goals": [
+      {
+        "id": "goal-bag",
+        "name": "Túi mới",
+        "emoji": "👜",
+        "target": 2500000,
+        "saved": 1650000,
+        "deadline": "2027-03-01",
+        "createdAt": "2026-10-19T02:00:00.000Z"
+      },
+      {
+        "id": "goal-trip",
+        "name": "Chuyến Đà Lạt",
+        "emoji": "🌸",
+        "target": 4000000,
+        "saved": 800000,
+        "deadline": null,
+        "createdAt": "2026-11-18T02:00:00.000Z"
+      },
+      {
+        "id": "goal-emergency",
+        "name": "Quỹ khẩn cấp",
+        "emoji": "🛟",
+        "target": 3000000,
+        "saved": 3000000,
+        "deadline": null,
+        "createdAt": "2026-09-19T02:00:00.000Z"
+      }
+    ],
+    "recurring": [
+      {
+        "id": "rule-spotify",
+        "title": "Spotify",
+        "type": "expense",
+        "amount": 59000,
+        "categoryId": "cat-subscriptions",
+        "frequency": "monthly",
+        "day": 10,
+        "startDate": "2026-11-10",
+        "lastDate": "2026-12-10",
+        "active": true
+      },
+      {
+        "id": "rule-grocery",
+        "title": "Đi chợ tuần",
+        "type": "expense",
+        "amount": 350000,
+        "categoryId": "cat-food",
+        "frequency": "weekly",
+        "day": 6,
+        "startDate": "2026-12-05",
+        "lastDate": "2026-12-12",
+        "active": true
+      },
+      {
+        "id": "rule-gym",
+        "title": "Phí phòng gym",
+        "type": "expense",
+        "amount": 300000,
+        "categoryId": "cat-health",
+        "frequency": "monthly",
+        "day": 1,
+        "startDate": "2026-10-01",
+        "lastDate": "2026-11-01",
+        "active": false
+      }
+    ]
+  },
+  "wellness": {
+    "waterGoalMl": 2000,
+    "water": [
+      {
+        "id": "water-024",
+        "day": "2026-12-14",
+        "ml": 1000,
+        "at": "2026-12-14T01:00:00.000Z"
+      },
+      {
+        "id": "water-025",
+        "day": "2026-12-14",
+        "ml": 1100,
+        "at": "2026-12-14T08:00:00.000Z"
+      },
+      {
+        "id": "water-026",
+        "day": "2026-12-15",
+        "ml": 1000,
+        "at": "2026-12-15T01:00:00.000Z"
+      },
+      {
+        "id": "water-027",
+        "day": "2026-12-15",
+        "ml": 1100,
+        "at": "2026-12-15T08:00:00.000Z"
+      },
+      {
+        "id": "water-028",
+        "day": "2026-12-16",
+        "ml": 1000,
+        "at": "2026-12-16T01:00:00.000Z"
+      },
+      {
+        "id": "water-029",
+        "day": "2026-12-16",
+        "ml": 1100,
+        "at": "2026-12-16T08:00:00.000Z"
+      },
+      {
+        "id": "water-030",
+        "day": "2026-12-17",
+        "ml": 1000,
+        "at": "2026-12-17T01:00:00.000Z"
+      },
+      {
+        "id": "water-031",
+        "day": "2026-12-17",
+        "ml": 1100,
+        "at": "2026-12-17T08:00:00.000Z"
+      },
+      {
+        "id": "water-032",
+        "day": "2026-12-18",
+        "ml": 750,
+        "at": "2026-12-18T01:30:00.000Z"
+      },
+      {
+        "id": "water-033",
+        "day": "2026-12-18",
+        "ml": 500,
+        "at": "2026-12-18T05:10:00.000Z"
+      }
+    ],
+    "habits": [
+      {
+        "id": "habit-skincare",
+        "name": "Skincare buổi tối",
+        "emoji": "🧴",
+        "days": [],
+        "archived": false,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "habit-vitamin",
+        "name": "Uống vitamin",
+        "emoji": "💊",
+        "days": [],
+        "archived": false,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "habit-gym",
+        "name": "Tập gym",
+        "emoji": "🏃‍♀️",
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "archived": false,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "habit-yoga",
+        "name": "Giãn cơ",
+        "emoji": "🧘‍♀️",
+        "days": [],
+        "archived": true,
+        "createdAt": "2026-09-29T02:00:00.000Z"
+      }
+    ],
+    "habitChecks": [
+      {
+        "habitId": "habit-skincare",
+        "day": "2026-12-15"
+      },
+      {
+        "habitId": "habit-skincare",
+        "day": "2026-12-16"
+      },
+      {
+        "habitId": "habit-skincare",
+        "day": "2026-12-17"
+      },
+      {
+        "habitId": "habit-skincare",
+        "day": "2026-12-18"
+      },
+      {
+        "habitId": "habit-vitamin",
+        "day": "2026-12-14"
+      },
+      {
+        "habitId": "habit-vitamin",
+        "day": "2026-12-15"
+      },
+      {
+        "habitId": "habit-vitamin",
+        "day": "2026-12-16"
+      },
+      {
+        "habitId": "habit-vitamin",
+        "day": "2026-12-17"
+      },
+      {
+        "habitId": "habit-gym",
+        "day": "2026-12-16"
+      },
+      {
+        "habitId": "habit-gym",
+        "day": "2026-12-18"
+      }
+    ],
+    "reminders": [
+      {
+        "id": "rem-water",
+        "title": "Uống nước ♡",
+        "kind": "water",
+        "schedule": {
+          "kind": "interval",
+          "everyMinutes": 120,
+          "from": "08:00",
+          "to": "20:00"
+        },
+        "enabled": true,
+        "lastFiredAt": null,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "rem-breakfast",
+        "title": "Ăn sáng",
+        "kind": "meal",
+        "schedule": {
+          "kind": "daily",
+          "time": "07:30"
+        },
+        "enabled": true,
+        "lastFiredAt": null,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "rem-workout",
+        "title": "Tập gym",
+        "kind": "exercise",
+        "schedule": {
+          "kind": "weekdays",
+          "days": [
+            1,
+            3,
+            5
+          ],
+          "time": "17:30"
+        },
+        "enabled": true,
+        "lastFiredAt": null,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "rem-skincare",
+        "title": "Skincare",
+        "kind": "skincare",
+        "schedule": {
+          "kind": "daily",
+          "time": "22:30"
+        },
+        "enabled": true,
+        "lastFiredAt": null,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "rem-sleep",
+        "title": "Đi ngủ sớm",
+        "kind": "sleep",
+        "schedule": {
+          "kind": "daily",
+          "time": "23:00"
+        },
+        "enabled": false,
+        "lastFiredAt": null,
+        "createdAt": "2026-11-08T02:00:00.000Z"
+      },
+      {
+        "id": "rem-linh",
+        "title": "Hẹn cà phê với Linh",
+        "kind": "custom",
+        "schedule": {
+          "kind": "once",
+          "date": "2026-12-20",
+          "time": "19:00"
+        },
+        "enabled": true,
+        "lastFiredAt": null,
+        "createdAt": "2026-12-15T02:00:00.000Z"
+      }
+    ]
+  },
+  "kitchen": {
+    "recipes": [
+      {
+        "id": "recipe-chicken-salad",
+        "name": "Chicken Avocado Salad",
+        "emoji": "🥗",
+        "minutes": 25,
+        "servings": 2,
+        "calories": 420,
+        "ingredients": [
+          {
+            "name": "Chicken breast",
+            "amount": "200 g"
+          },
+          {
+            "name": "Avocado",
+            "amount": "1 quả"
+          },
+          {
+            "name": "Tomato",
+            "amount": "2 quả"
+          },
+          {
+            "name": "Lettuce",
+            "amount": "1 nắm"
+          },
+          {
+            "name": "Olive oil",
+            "amount": "1 muỗng canh"
+          }
+        ],
+        "steps": [
+          "Ướp ức gà với muối và tiêu, áp chảo 6 phút mỗi mặt.",
+          "Thái avocado, cà chua và xà lách.",
+          "Xé gà, trộn với rau và dầu olive."
+        ],
+        "tags": [
+          "healthy",
+          "highProtein",
+          "lunch"
+        ],
+        "favorite": true,
+        "createdAt": "2026-11-18T02:00:00.000Z",
+        "updatedAt": "2026-12-13T02:00:00.000Z"
+      },
+      {
+        "id": "recipe-yogurt-bowl",
+        "name": "Greek Yogurt + Strawberry",
+        "emoji": "🍓",
+        "minutes": 5,
+        "servings": 1,
+        "calories": 220,
+        "ingredients": [
+          {
+            "name": "Sữa chua Hy Lạp",
+            "amount": "150 g"
+          },
+          {
+            "name": "Dâu tây",
+            "amount": "6 quả"
+          },
+          {
+            "name": "Granola",
+            "amount": "2 muỗng"
+          }
+        ],
+        "steps": [
+          "Cho sữa chua vào bát.",
+          "Thêm dâu thái lát và granola."
+        ],
+        "tags": [
+          "breakfast",
+          "quick",
+          "healthy"
+        ],
+        "favorite": true,
+        "createdAt": "2026-11-23T02:00:00.000Z",
+        "updatedAt": "2026-11-23T02:00:00.000Z"
+      },
+      {
+        "id": "recipe-salmon",
+        "name": "Salmon & Vegetables",
+        "emoji": "🐟",
+        "minutes": 30,
+        "servings": 2,
+        "calories": null,
+        "ingredients": [
+          {
+            "name": "Cá hồi phi lê",
+            "amount": "2 miếng"
+          },
+          {
+            "name": "Bông cải xanh",
+            "amount": "150 g"
+          },
+          {
+            "name": "Cà rốt",
+            "amount": "1 củ"
+          },
+          {
+            "name": "Chanh",
+            "amount": "1/2 quả"
+          }
+        ],
+        "steps": [
+          "Nướng cá hồi 180°C khoảng 12 phút.",
+          "Luộc rau nhanh rồi vắt chanh."
+        ],
+        "tags": [
+          "dinner",
+          "highProtein"
+        ],
+        "favorite": false,
+        "createdAt": "2026-11-28T02:00:00.000Z",
+        "updatedAt": "2026-11-28T02:00:00.000Z"
+      },
+      {
+        "id": "recipe-veggie-stirfry",
+        "name": "Đậu hũ xào nấm",
+        "emoji": "🍄",
+        "minutes": 15,
+        "servings": 2,
+        "calories": null,
+        "ingredients": [
+          {
+            "name": "Đậu hũ",
+            "amount": "200 g"
+          },
+          {
+            "name": "Nấm đông cô",
+            "amount": "100 g"
+          },
+          {
+            "name": "Tỏi",
+            "amount": "2 tép"
+          },
+          {
+            "name": "Nước tương",
+            "amount": "1 muỗng canh"
+          }
+        ],
+        "steps": [
+          "Chiên vàng đậu hũ.",
+          "Xào tỏi, nấm, rồi cho đậu hũ và nước tương vào."
+        ],
+        "tags": [
+          "vegetarian",
+          "quick",
+          "dinner"
+        ],
+        "favorite": false,
+        "createdAt": "2026-12-03T02:00:00.000Z",
+        "updatedAt": "2026-12-03T02:00:00.000Z"
+      },
+      {
+        "id": "recipe-cookies",
+        "name": "Bánh quy yến mạch",
+        "emoji": "🍪",
+        "minutes": 40,
+        "servings": 12,
+        "calories": 110,
+        "ingredients": [
+          {
+            "name": "Yến mạch",
+            "amount": "150 g"
+          },
+          {
+            "name": "Chuối chín",
+            "amount": "1 quả"
+          },
+          {
+            "name": "Mật ong",
+            "amount": "2 muỗng"
+          }
+        ],
+        "steps": [
+          "Nghiền chuối, trộn với yến mạch và mật ong.",
+          "Nặn viên, nướng 170°C 15 phút."
+        ],
+        "tags": [
+          "snack",
+          "vegetarian"
+        ],
+        "favorite": false,
+        "createdAt": "2026-12-08T02:00:00.000Z",
+        "updatedAt": "2026-12-08T02:00:00.000Z"
+      }
+    ],
+    "mealPlan": [
+      {
+        "id": "meal-034",
+        "day": "2026-12-16",
+        "meal": "breakfast",
+        "recipeId": "recipe-yogurt-bowl",
+        "text": null
+      },
+      {
+        "id": "meal-035",
+        "day": "2026-12-16",
+        "meal": "lunch",
+        "recipeId": "recipe-chicken-salad",
+        "text": null
+      },
+      {
+        "id": "meal-036",
+        "day": "2026-12-16",
+        "meal": "dinner",
+        "recipeId": null,
+        "text": "Cơm nhà với canh rong biển"
+      },
+      {
+        "id": "meal-037",
+        "day": "2026-12-18",
+        "meal": "breakfast",
+        "recipeId": "recipe-yogurt-bowl",
+        "text": null
+      },
+      {
+        "id": "meal-038",
+        "day": "2026-12-18",
+        "meal": "lunch",
+        "recipeId": null,
+        "text": "Bún bò với bạn"
+      },
+      {
+        "id": "meal-039",
+        "day": "2026-12-18",
+        "meal": "dinner",
+        "recipeId": "recipe-veggie-stirfry",
+        "text": null
+      },
+      {
+        "id": "meal-040",
+        "day": "2026-12-19",
+        "meal": "dinner",
+        "recipeId": "recipe-salmon",
+        "text": null
+      },
+      {
+        "id": "meal-041",
+        "day": "2026-12-20",
+        "meal": "snack",
+        "recipeId": "recipe-cookies",
+        "text": null
+      }
+    ],
+    "shopping": [
+      {
+        "id": "shop-042",
+        "name": "Ức gà",
+        "amount": "400 g",
+        "done": false,
+        "recipeId": "recipe-chicken-salad",
+        "createdAt": "2026-12-17T13:00:00.000Z"
+      },
+      {
+        "id": "shop-043",
+        "name": "Avocado",
+        "amount": "2 quả",
+        "done": false,
+        "recipeId": "recipe-chicken-salad",
+        "createdAt": "2026-12-17T13:00:00.000Z"
+      },
+      {
+        "id": "shop-044",
+        "name": "Cá hồi phi lê",
+        "amount": "2 miếng",
+        "done": false,
+        "recipeId": "recipe-salmon",
+        "createdAt": "2026-12-17T13:00:00.000Z"
+      },
+      {
+        "id": "shop-045",
+        "name": "Sữa chua Hy Lạp",
+        "amount": "500 g",
+        "done": true,
+        "recipeId": null,
+        "createdAt": "2026-12-16T13:00:00.000Z"
+      },
+      {
+        "id": "shop-046",
+        "name": "Giấy vệ sinh",
+        "amount": "",
+        "done": true,
+        "recipeId": null,
+        "createdAt": "2026-12-15T13:00:00.000Z"
+      },
+      {
+        "id": "shop-047",
+        "name": "Hoa quả",
+        "amount": "",
+        "done": false,
+        "recipeId": null,
+        "createdAt": "2026-12-18T02:00:00.000Z"
+      }
+    ]
+  },
+  "closet": {
+    "items": [
+      {
+        "id": "closet-item-001",
+        "name": "Cardigan hồng",
+        "category": "tops",
+        "color": "hồng pastel",
+        "brand": "Uniqlo",
+        "seasons": [
+          "spring",
+          "autumn"
+        ],
+        "tags": [
+          "cute",
+          "basic"
+        ],
+        "photo": "1765000000002-2.png",
+        "favorite": true,
+        "price": 350000,
+        "createdAt": "2026-12-12T11:00:00.000Z"
+      },
+      {
+        "id": "closet-item-002",
+        "name": "Quần jean ống rộng",
+        "category": "bottoms",
+        "color": "xanh nhạt",
+        "brand": "",
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "tags": [
+          "everyday"
+        ],
+        "photo": null,
+        "favorite": false,
+        "price": 480000,
+        "createdAt": "2026-11-18T11:00:00.000Z"
+      },
+      {
+        "id": "closet-item-003",
+        "name": "Giày sneaker trắng",
+        "category": "shoes",
+        "color": "trắng",
+        "brand": "Converse",
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "tags": [
+          "everyday",
+          "comfy"
+        ],
+        "photo": "1765000000003-3.png",
+        "favorite": true,
+        "price": null,
+        "createdAt": "2026-11-03T11:00:00.000Z"
+      },
+      {
+        "id": "closet-item-004",
+        "name": "Váy 2 dây",
+        "category": "dresses",
+        "color": "đen",
+        "brand": "",
+        "seasons": [
+          "summer"
+        ],
+        "tags": [
+          "party"
+        ],
+        "photo": "1765000000004-4.png",
+        "favorite": false,
+        "price": 260000,
+        "createdAt": "2026-10-19T11:00:00.000Z"
+      },
+      {
+        "id": "closet-item-005",
+        "name": "Túi tote canvas",
+        "category": "bags",
+        "color": "be",
+        "brand": "",
+        "seasons": [
+          "spring",
+          "summer"
+        ],
+        "tags": [
+          "school"
+        ],
+        "photo": null,
+        "favorite": false,
+        "price": 120000,
+        "createdAt": "2026-11-28T11:00:00.000Z"
+      },
+      {
+        "id": "closet-item-006",
+        "name": "Khuyên tai vàng",
+        "category": "jewelry",
+        "color": "vàng",
+        "brand": "",
+        "seasons": [],
+        "tags": [
+          "accessory"
+        ],
+        "photo": null,
+        "favorite": true,
+        "price": null,
+        "createdAt": "2026-10-29T11:00:00.000Z"
+      },
+      {
+        "id": "closet-item-007",
+        "name": "Áo khoác denim",
+        "category": "outerwear",
+        "color": "xanh đậm",
+        "brand": "Levi's",
+        "seasons": [
+          "autumn",
+          "winter"
+        ],
+        "tags": [
+          "layer"
+        ],
+        "photo": null,
+        "favorite": false,
+        "price": 690000,
+        "createdAt": "2026-09-29T11:00:00.000Z"
+      }
+    ],
+    "outfits": [
+      {
+        "id": "outfit-uni",
+        "name": "Đi học nhẹ nhàng",
+        "itemIds": [
+          "closet-item-001",
+          "closet-item-002",
+          "closet-item-003",
+          "closet-item-005"
+        ],
+        "occasion": "school",
+        "favorite": true,
+        "createdAt": "2026-11-28T12:00:00.000Z"
+      },
+      {
+        "id": "outfit-date",
+        "name": "Hẹn cà phê",
+        "itemIds": [
+          "closet-item-004",
+          "closet-item-003",
+          "closet-item-006"
+        ],
+        "occasion": "date",
+        "favorite": true,
+        "createdAt": "2026-12-08T12:00:00.000Z"
+      },
+      {
+        "id": "outfit-party",
+        "name": "Tiệc cuối tuần",
+        "itemIds": [
+          "closet-item-004",
+          "closet-item-006",
+          "closet-item-007"
+        ],
+        "occasion": "party",
+        "favorite": false,
+        "createdAt": "2026-12-13T12:00:00.000Z"
+      },
+      {
+        "id": "outfit-work",
+        "name": "Đi làm",
+        "itemIds": [
+          "closet-item-007",
+          "closet-item-002",
+          "closet-item-003"
+        ],
+        "occasion": "work",
+        "favorite": false,
+        "createdAt": "2026-12-15T12:00:00.000Z"
+      }
+    ],
+    "plan": [
+      {
+        "day": "2026-12-18",
+        "outfitId": "outfit-uni"
+      },
+      {
+        "day": "2026-12-19",
+        "outfitId": "outfit-date"
+      },
+      {
+        "day": "2026-12-20",
+        "outfitId": "outfit-date"
+      },
+      {
+        "day": "2026-12-23",
+        "outfitId": "outfit-party"
+      }
+    ]
+  },
+  "moments": [
+    {
+      "id": "moment-001",
+      "photo": "1765000000005-5.png",
+      "caption": "Matcha hẹn Linh 🍵 ai cũng nói ngon",
+      "mood": "🥰",
+      "day": "2026-12-17",
+      "outfitId": "outfit-date",
+      "audience": "private",
+      "createdAt": "2026-12-17T08:20:00.000Z"
+    },
+    {
+      "id": "moment-002",
+      "photo": "1765000000006-6.png",
+      "caption": "Lần đầu nấu món salad này, khá ổn ♡",
+      "mood": "😊",
+      "day": "2026-12-18",
+      "outfitId": null,
+      "audience": "private",
+      "createdAt": "2026-12-18T05:40:00.000Z"
+    },
+    {
+      "id": "moment-003",
+      "photo": "1765000000007-7.png",
+      "caption": "Cuối tuần nhớ đi ngủ sớm",
+      "mood": "😴",
+      "day": "2026-12-14",
+      "outfitId": null,
+      "audience": "private",
+      "createdAt": "2026-12-14T15:10:00.000Z"
+    }
+  ],
+  "settings": {
+    "language": "vi",
+    "theme": "lavender-dream",
+    "currency": "VND",
+    "decorations": true,
+    "notifyWellness": true,
+    "notifyBudget": true,
+    "closeToTray": true
+  },
+  "state": {}
+}
