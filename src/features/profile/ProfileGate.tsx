@@ -11,7 +11,7 @@ import { useMessages } from "@/i18n/react";
 import { errorText } from "@/i18n/common";
 import { TitleBar } from "@/components/layout/TitleBar";
 import { isTouchOS } from "@/hooks/use-phone";
-import luvieIcon from "@/assets/luvie-icon.svg";
+import luvieLogo from "@/assets/Luvie_logo.png";
 
 const messages = defineMessages({
   en: {
@@ -89,7 +89,7 @@ function Onboarding() {
           <Sparkle className="top-6 right-8" />
           <Sparkle className="bottom-10 left-6 [animation-delay:1.2s]" />
           <div className="flex flex-col items-center gap-2 text-center">
-            <img src={luvieIcon} alt="" className="h-16 w-16" draggable={false} />
+            <img src={luvieLogo} alt="Luvie" className="h-16 w-auto" draggable={false} />
             <h1 className="text-candy text-2xl font-extrabold">{t.welcome}</h1>
             <p className="max-w-sm text-sm text-text-secondary">{t.tagline}</p>
           </div>

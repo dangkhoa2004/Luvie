@@ -154,6 +154,27 @@
   --focus-ring: #c2410c;
 }
 
+/* Christmas: deep red with green accents, for the holiday season. */
+[data-theme="christmas"] {
+  --background: #1b0709;
+  --primary: #e53940;
+  --primary-hover: #f25560;
+  --primary-soft: rgb(229 57 64 / 0.18);
+  --secondary: #3ddc84;
+  --on-primary: #ffffff;
+  --text-primary: #fff7f2;
+  --text-secondary: #f0cfc8;
+  --text-muted: #c39c95;
+  --border: rgb(255 210 200 / 0.16);
+  --glow: rgb(229 57 64 / 0.55);
+  --backdrop-a: rgb(229 57 64 / 0.28);
+  --backdrop-b: rgb(61 220 132 / 0.18);
+  --backdrop-c: rgb(255 255 255 / 0.06);
+  --card-strong: linear-gradient(155deg, rgb(52 14 18 / 0.94), rgb(28 8 10 / 0.94));
+  --card-edge: rgb(255 190 180 / 0.2);
+  --focus-ring: #ffd7a8;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);
@@ -599,6 +620,29 @@
 .skeleton {
   background: var(--surface-elevated);
   border-radius: 10px;
+}
+
+/* Snow: small flakes falling from the top. Decorative only; off for reduced motion. */
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 999px;
+  background: #ffffff;
+  opacity: 0.85;
+  animation-name: luvie-snow;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes luvie-snow {
+  to {
+    transform: translateY(110vh);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    animation: none;
+    display: none;
+  }
 }
 
 .safe-top {

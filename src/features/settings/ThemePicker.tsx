@@ -15,6 +15,7 @@ export const themeNames = defineMessages({
       "strawberry-milk": "Strawberry Milk",
       "lavender-dream": "Lavender Dream",
       "soft-peach": "Soft Peach",
+      christmas: "Christmas",
     } satisfies Record<ThemeId, string>,
   },
   vi: {
@@ -26,6 +27,7 @@ export const themeNames = defineMessages({
       "strawberry-milk": "Strawberry Milk",
       "lavender-dream": "Lavender Dream",
       "soft-peach": "Soft Peach",
+      christmas: "Giáng sinh",
     },
   },
 });

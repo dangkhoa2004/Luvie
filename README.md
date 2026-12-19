@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/assets/luvie-icon.svg" alt="Luvie" width="112" />
+<img src="src/assets/Luvie_icon.png" alt="Luvie" width="112" />
 
 # Luvie
 
@@ -63,7 +63,7 @@ no cloud: everything is saved on your own computer.
 
 **Desktop**
 
-- Six themes: Neon Pink, Cherry Night, Midnight Pink, Strawberry Milk, Lavender Dream and Soft Peach.
+- Seven themes: Neon Pink, Cherry Night, Midnight Pink, Strawberry Milk, Lavender Dream, Soft Peach and a Christmas theme.
   Sparkles and glow can be turned off.
 - Vietnamese and English.
 - Windows notifications you control by category, tray icon, single instance, keyboard focus rings

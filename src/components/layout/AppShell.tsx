@@ -5,6 +5,8 @@ import { TitleBar } from "./TitleBar";
 import { navMessages, Sidebar } from "./Sidebar";
 import { IconButton } from "@/components/ui/primitives";
 import { isTouchOS, useIsPhone } from "@/hooks/use-phone";
+import { useSettingsValue } from "@/hooks/data";
+import { ChristmasArt, Snowfall } from "./Christmas";
 import { useMessages } from "@/i18n/react";
 import { common } from "@/i18n/common";
 
@@ -12,6 +14,8 @@ import { common } from "@/i18n/common";
 export function AppShell() {
   const location = useLocation();
   const phone = useIsPhone();
+  const { theme, decorations } = useSettingsValue();
+  const christmas = theme === "christmas" && decorations;
   const t = useMessages(navMessages);
   const [menuOpen, setMenuOpen] = useState(false);
   const [menuPath, setMenuPath] = useState(location.pathname);
@@ -23,6 +27,8 @@ export function AppShell() {
 
   return (
     <div className="relative flex h-full flex-col">
+      {christmas ? <Snowfall /> : null}
+      {christmas && !phone ? <ChristmasArt /> : null}
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:text-on-primary"

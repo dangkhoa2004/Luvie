@@ -23,6 +23,7 @@ export const THEME_INFO: Readonly<Record<ThemeId, ThemeInfo>> = {
     swatch: ["#f7f3ff", "#8b5cf6", "#f08cc8"],
   },
   "soft-peach": { id: "soft-peach", mode: "light", swatch: ["#fff7f2", "#e8590c", "#ff9eb0"] },
+  christmas: { id: "christmas", mode: "dark", swatch: ["#1b0709", "#e53940", "#3ddc84"] },
 };
 
 /** Applies a theme and the decorations preference to the document root. Safe to call repeatedly. */

@@ -8,6 +8,7 @@ export const THEMES = [
   "strawberry-milk",
   "lavender-dream",
   "soft-peach",
+  "christmas",
 ] as const;
 export type ThemeId = (typeof THEMES)[number];
 

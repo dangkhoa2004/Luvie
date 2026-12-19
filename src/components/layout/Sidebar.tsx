@@ -18,7 +18,7 @@ import { defineMessages } from "@/i18n/core";
 import { useMessages } from "@/i18n/react";
 import { useProfile } from "@/hooks/data";
 import { Photo } from "@/components/ui/luvie";
-import luvieIcon from "@/assets/luvie-icon.svg";
+import luvieIcon from "@/assets/Luvie_icon.png";
 
 export const navMessages = defineMessages({
   en: {

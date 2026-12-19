@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { cn } from "@/lib/cn";
 import { isTauriHost } from "@/infrastructure/tauri/platform";
-import luvieIcon from "@/assets/luvie-icon.svg";
+import luvieIcon from "@/assets/Luvie_icon.png";
 import { defineMessages } from "@/i18n/core";
 import { useMessages } from "@/i18n/react";
 
